@@ -1,0 +1,20 @@
+{
+  "name": "apischema",
+  "package": "apischema",
+  "version": "1.0.0",
+  "title": "مكتبة apischema للغة APL",
+  "description": "مكتبة apischema للغة APL. كلمات عربية للغة APL تلف حزمة apischema.",
+  "entry": "apischema_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apischema"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "apischema"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-apischema"
+}
